@@ -242,7 +242,7 @@ section{padding:96px 0}
 
 /* ---------- Footer ---------- */
 .footer{background:var(--navy-deep);color:#B9C8D6;padding:64px 0 0;font-size:14.5px}
-.footer__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+.footer__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1.3fr;gap:32px}
 .footer img{height:58px;width:auto;margin-bottom:16px}
 .footer h4{font-family:var(--font-nav);color:var(--white);font-size:18px;font-weight:600;margin-bottom:14px;letter-spacing:.5px}
 .footer ul{list-style:none;display:grid;gap:8px}
@@ -338,6 +338,7 @@ section{padding:96px 0}
   .services__grid,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sectors__grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .footer__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer__grid>div:first-child{grid-column:1/-1}
 }
 @media (max-width:920px){
   .burger{display:flex}
