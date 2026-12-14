@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var WHATSAPP = '5512991821983';           // (12) 99182-1983, confirmar com o cliente
+  var WHATSAPP = '5512991821983';           // WhatsApp comercial (12) 99182-1983
   var COOKIE_KEY = 'lk_cookie_consent_v1';
 
   function $(s, c) { return (c || document).querySelector(s); }
