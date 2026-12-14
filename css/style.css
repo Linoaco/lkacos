@@ -252,10 +252,9 @@ section{padding:96px 0}
 .social a{width:42px;height:42px;border-radius:8px;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;transition:background .2s}
 .social a:hover{background:var(--teal);border-color:var(--teal)}
 .social svg{width:18px;height:18px;fill:#fff}
-.footer__legal{margin-top:48px;border-top:1px solid rgba(255,255,255,.1);padding:22px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;font-size:13px;color:#7F93A6}
-.footer__legal nav{display:flex;flex-wrap:wrap;gap:6px 18px}
-.footer__legal button{background:none;border:0;color:inherit;text-decoration:underline;font-size:13px;padding:0}
-.footer__legal button:hover{color:var(--cyan)}
+.footer__legal{margin-top:48px;border-top:1px solid rgba(255,255,255,.1);padding:22px 0;text-align:center;font-size:13px;color:#7F93A6}
+.footer__btn{background:none;border:0;color:inherit;font:inherit;padding:0;cursor:pointer;text-align:left}
+.footer__btn:hover{color:var(--cyan)}
 .footer__copy{line-height:1.7}
 .footer__credit{color:inherit;text-decoration:none}
 .footer__credit:hover{color:var(--cyan);text-decoration:underline}
