@@ -1,0 +1,1 @@
+Extraia o arquivo lk-acos-midias.zip (baixado no seu computador) na raiz deste site, na mesma pasta do index.html. As fotos, logos e o catálogo vão cair nas pastas certas automaticamente.
